@@ -4,24 +4,24 @@
   "sourceUrl": "https://bulgarian-football.com/parva-liga.html",
   "season": "2026-2027",
   "timezone": "Europe/Sofia",
-  "updatedAt": "2026-11-29T01:36:06.257583+00:00",
-  "lastSuccessAt": "2026-11-29T01:36:06.257583+00:00",
+  "updatedAt": "2026-11-29T09:26:44.517335+00:00",
+  "lastSuccessAt": "2026-11-29T09:26:44.517335+00:00",
   "standingsPolicy": "published-source-order",
   "pages": {
     "parva_liga": {
       "url": "https://bulgarian-football.com/parva-liga.html",
-      "sha256": "2e0453e317b7f5d1608ca027d5268a816288fde8df1ce0704c4cf29c498ead53",
-      "checkedAt": "2026-11-29T01:36:06.257583+00:00"
+      "sha256": "2606980cd9dfb0fb246a7187d69d024b581b5fdd3bea5d0d781aa8afe6c36991",
+      "checkedAt": "2026-11-29T09:26:44.517335+00:00"
     },
     "europe": {
       "url": "https://bulgarian-football.com/evroturniri.html",
-      "sha256": "6dd1f01876513de68f39f2fa4b5dcd14969aa7aff8ef50e329aab85fadaf7556",
-      "checkedAt": "2026-11-29T01:36:06.257583+00:00"
+      "sha256": "5c429a1c35053d64b22633e979ff53ad88c777a01e9ae76b753fb429365384d6",
+      "checkedAt": "2026-11-29T09:26:44.517335+00:00"
     },
     "today": {
       "url": "https://bulgarian-football.com/machovete-dnes.html",
-      "sha256": "1e2eb45985c228df5df73af8b6c85716b64dedd6896fd5fe7437d961fd6ffdd6",
-      "checkedAt": "2026-11-29T01:36:06.257583+00:00"
+      "sha256": "34d1df2c42c0b8e94443be5d43bd8569976b3a815775029a70d9cfce19d5cf0d",
+      "checkedAt": "2026-11-29T09:26:44.517335+00:00"
     }
   },
   "table": [
@@ -4244,40 +4244,6 @@
       "competition": "Първа професионална лига - Първа фаза"
     },
     {
-      "id": "bf-adc020945bd6",
-      "dateEvent": "2026-11-29",
-      "strTime": "13:30:00",
-      "intRound": "",
-      "roundLabel": "Югоизточна Трета лига",
-      "strHomeTeam": "Арда",
-      "strAwayTeam": "ЦСКА",
-      "source": "bulgarian-football.com",
-      "timezone": "Europe/Sofia",
-      "timeConfirmed": true,
-      "status": "scheduled",
-      "kickoffAt": "2026-11-29T13:30:00+02:00",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "competition": "Югоизточна Трета лига"
-    },
-    {
-      "id": "bf-e77329dadd0d",
-      "dateEvent": "2026-11-29",
-      "strTime": "13:30:00",
-      "intRound": "",
-      "roundLabel": "Югоизточна Трета лига",
-      "strHomeTeam": "Барокко (София)",
-      "strAwayTeam": "ЦСКА",
-      "source": "bulgarian-football.com",
-      "timezone": "Europe/Sofia",
-      "timeConfirmed": true,
-      "status": "scheduled",
-      "kickoffAt": "2026-11-29T13:30:00+02:00",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "competition": "Югоизточна Трета лига"
-    },
-    {
       "id": "bf-fd093a76430a",
       "dateEvent": "2026-11-29",
       "strTime": "13:30:00",
@@ -4533,23 +4499,6 @@
       "competition": "Югоизточна Трета лига"
     },
     {
-      "id": "bf-1b0f776a2ade",
-      "dateEvent": "2026-11-29",
-      "strTime": "14:00:00",
-      "intRound": "",
-      "roundLabel": "Североизточна Трета лига",
-      "strHomeTeam": "Устрем Д",
-      "strAwayTeam": "Черно море",
-      "source": "bulgarian-football.com",
-      "timezone": "Europe/Sofia",
-      "timeConfirmed": true,
-      "status": "scheduled",
-      "kickoffAt": "2026-11-29T14:00:00+02:00",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "competition": "Североизточна Трета лига"
-    },
-    {
       "id": "bf-10e2030893fd",
       "dateEvent": "2026-11-29",
       "strTime": "14:00:00",
@@ -4788,23 +4737,6 @@
       "competition": "Югоизточна Трета лига"
     },
     {
-      "id": "bf-b5c2dc045836",
-      "dateEvent": "2026-11-29",
-      "strTime": "14:30:00",
-      "intRound": "",
-      "roundLabel": "Югоизточна Трета лига",
-      "strHomeTeam": "Ботев II",
-      "strAwayTeam": "Атлетик",
-      "source": "bulgarian-football.com",
-      "timezone": "Europe/Sofia",
-      "timeConfirmed": true,
-      "status": "scheduled",
-      "kickoffAt": "2026-11-29T14:30:00+02:00",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "competition": "Югоизточна Трета лига"
-    },
-    {
       "id": "bf-4c83ce6270b5",
       "dateEvent": "2026-11-29",
       "strTime": "14:30:00",
@@ -5009,23 +4941,6 @@
       "competition": "Югоизточна Трета лига"
     },
     {
-      "id": "bf-9267f19193e3",
-      "dateEvent": "2026-11-29",
-      "strTime": "14:30:00",
-      "intRound": "",
-      "roundLabel": "Югоизточна Трета лига",
-      "strHomeTeam": "Локомотив Пловдив",
-      "strAwayTeam": "Спартак 1947",
-      "source": "bulgarian-football.com",
-      "timezone": "Europe/Sofia",
-      "timeConfirmed": true,
-      "status": "scheduled",
-      "kickoffAt": "2026-11-29T14:30:00+02:00",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "competition": "Югоизточна Трета лига"
-    },
-    {
       "id": "bf-c0db93142ec3",
       "dateEvent": "2026-11-29",
       "strTime": "14:30:00",
@@ -5135,23 +5050,6 @@
       "roundLabel": "Югоизточна Трета лига",
       "strHomeTeam": "Младежки съюз",
       "strAwayTeam": "Сокол",
-      "source": "bulgarian-football.com",
-      "timezone": "Europe/Sofia",
-      "timeConfirmed": true,
-      "status": "scheduled",
-      "kickoffAt": "2026-11-29T14:30:00+02:00",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "competition": "Югоизточна Трета лига"
-    },
-    {
-      "id": "bf-98a1b9ac7ee7",
-      "dateEvent": "2026-11-29",
-      "strTime": "14:30:00",
-      "intRound": "",
-      "roundLabel": "Югоизточна Трета лига",
-      "strHomeTeam": "Нефтохимик 1962",
-      "strAwayTeam": "Гигант",
       "source": "bulgarian-football.com",
       "timezone": "Europe/Sofia",
       "timeConfirmed": true,
