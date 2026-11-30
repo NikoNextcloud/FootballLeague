@@ -4,24 +4,24 @@
   "sourceUrl": "https://bulgarian-football.com/parva-liga.html",
   "season": "2026-2027",
   "timezone": "Europe/Sofia",
-  "updatedAt": "2026-11-30T08:58:03.341728+00:00",
-  "lastSuccessAt": "2026-11-30T08:58:03.341728+00:00",
+  "updatedAt": "2026-11-30T22:25:47.128574+00:00",
+  "lastSuccessAt": "2026-11-30T22:25:47.128574+00:00",
   "standingsPolicy": "published-source-order",
   "pages": {
     "parva_liga": {
       "url": "https://bulgarian-football.com/parva-liga.html",
-      "sha256": "c753c2da8e9ec8c6ce609464cac1babf1f6d4799093b9f52fd85381668aab7d3",
-      "checkedAt": "2026-11-30T08:58:03.341728+00:00"
+      "sha256": "05d7615212207da43dadfae349d8758dcdb230842d9f1b6da42cf46c94ca25f3",
+      "checkedAt": "2026-11-30T22:25:47.128574+00:00"
     },
     "europe": {
       "url": "https://bulgarian-football.com/evroturniri.html",
-      "sha256": "b0f12a9a825bc3d058c3b8236bcd7a80c050a46c5f906952abba85b82e81c931",
-      "checkedAt": "2026-11-30T08:58:03.341728+00:00"
+      "sha256": "985740c6cc254ee27418202b77ddd13996527ccb74fbb58902383eaac903c2ae",
+      "checkedAt": "2026-11-30T22:25:47.128574+00:00"
     },
     "today": {
       "url": "https://bulgarian-football.com/machovete-dnes.html",
-      "sha256": "64bffad97263a4ac59b740431c8213559217ad40efd62f7cdedfa097461a62bb",
-      "checkedAt": "2026-11-30T08:58:03.341728+00:00"
+      "sha256": "e7b8ca5b107baceedb8cc62b3af5f938a0cd00884e255d7171d0b21f4265a050",
+      "checkedAt": "2026-11-30T22:25:47.128574+00:00"
     }
   },
   "table": [
@@ -1947,38 +1947,6 @@
       "halftime": "3:0"
     },
     {
-      "id": "bf-6e936e6738de",
-      "dateEvent": "2026-11-30",
-      "strTime": "16:00:00",
-      "intRound": "16",
-      "roundLabel": "XVI кръг",
-      "strHomeTeam": "Септември София",
-      "strAwayTeam": "Левски",
-      "source": "bulgarian-football.com",
-      "timezone": "Europe/Sofia",
-      "timeConfirmed": true,
-      "status": "scheduled",
-      "kickoffAt": "2026-11-30T16:00:00+02:00",
-      "intHomeScore": null,
-      "intAwayScore": null
-    },
-    {
-      "id": "bf-0983b66c0236",
-      "dateEvent": "2026-12-01",
-      "strTime": "18:30:00",
-      "intRound": "16",
-      "roundLabel": "XVI кръг",
-      "strHomeTeam": "Дунав Русе",
-      "strAwayTeam": "ЦСКА",
-      "source": "bulgarian-football.com",
-      "timezone": "Europe/Sofia",
-      "timeConfirmed": true,
-      "status": "scheduled",
-      "kickoffAt": "2026-12-01T18:30:00+02:00",
-      "intHomeScore": null,
-      "intAwayScore": null
-    },
-    {
       "id": "bf-1fc7dc40b9a8",
       "dateEvent": "2026-12-03",
       "strTime": "18:30:00",
@@ -3736,35 +3704,35 @@
   ],
   "today": [
     {
-      "id": "bf-132ce1e4bbc9",
-      "dateEvent": "2026-11-30",
-      "strTime": "14:30:00",
-      "intRound": "",
-      "roundLabel": "Втора професионална лига",
-      "strHomeTeam": "Марек 1915",
-      "strAwayTeam": "Фратрия",
-      "source": "bulgarian-football.com",
-      "timezone": "Europe/Sofia",
-      "timeConfirmed": true,
-      "status": "scheduled",
-      "kickoffAt": "2026-11-30T14:30:00+02:00",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "competition": "Втора професионална лига"
-    },
-    {
-      "id": "bf-b9e6c265d378",
-      "dateEvent": "2026-11-30",
-      "strTime": "16:00:00",
+      "id": "bf-4a48d8d4df66",
+      "dateEvent": "2026-12-01",
+      "strTime": "11:00:00",
       "intRound": "",
       "roundLabel": "Първа професионална лига - Първа фаза",
-      "strHomeTeam": "Септември София",
-      "strAwayTeam": "Левски",
+      "strHomeTeam": "Бургас спорт",
+      "strAwayTeam": "Карнобат",
       "source": "bulgarian-football.com",
       "timezone": "Europe/Sofia",
       "timeConfirmed": true,
       "status": "scheduled",
-      "kickoffAt": "2026-11-30T16:00:00+02:00",
+      "kickoffAt": "2026-12-01T11:00:00+02:00",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "competition": "Първа професионална лига - Първа фаза"
+    },
+    {
+      "id": "bf-7b4be280de0d",
+      "dateEvent": "2026-12-01",
+      "strTime": "14:30:00",
+      "intRound": "",
+      "roundLabel": "Първа професионална лига - Първа фаза",
+      "strHomeTeam": "Вихър",
+      "strAwayTeam": "Нефтохимик 1962",
+      "source": "bulgarian-football.com",
+      "timezone": "Europe/Sofia",
+      "timeConfirmed": true,
+      "status": "scheduled",
+      "kickoffAt": "2026-12-01T14:30:00+02:00",
       "intHomeScore": null,
       "intAwayScore": null,
       "competition": "Първа професионална лига - Първа фаза"
