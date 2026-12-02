@@ -4,24 +4,24 @@
   "sourceUrl": "https://bulgarian-football.com/parva-liga.html",
   "season": "2026-2027",
   "timezone": "Europe/Sofia",
-  "updatedAt": "2026-12-01T11:10:38.428215+00:00",
-  "lastSuccessAt": "2026-12-01T11:10:38.428215+00:00",
+  "updatedAt": "2026-12-02T09:10:08.589592+00:00",
+  "lastSuccessAt": "2026-12-02T09:10:08.589592+00:00",
   "standingsPolicy": "published-source-order",
   "pages": {
     "parva_liga": {
       "url": "https://bulgarian-football.com/parva-liga.html",
-      "sha256": "bb6652c30233406761eb7a7fba0742e2bf27d48b352eb0af49c12ab63293b018",
-      "checkedAt": "2026-12-01T11:10:38.428215+00:00"
+      "sha256": "d86cd8df1a72545997a0e658d587cef8c19f701a855562ee63e857b8b04aa282",
+      "checkedAt": "2026-12-02T09:10:08.589592+00:00"
     },
     "europe": {
       "url": "https://bulgarian-football.com/evroturniri.html",
-      "sha256": "6b2997b9838a7fef49ee84d533ec25277e174810dacb7e19a111644904b07a41",
-      "checkedAt": "2026-12-01T11:10:38.428215+00:00"
+      "sha256": "0c093cd291b60674a86f47d9369f5c39146943b034c32248d977543c9d33078f",
+      "checkedAt": "2026-12-02T09:10:08.589592+00:00"
     },
     "today": {
       "url": "https://bulgarian-football.com/machovete-dnes.html",
-      "sha256": "2691b7469af9802a1ea3aaef2011a400c3f5e13ce3805385a307d404e85ffd6b",
-      "checkedAt": "2026-12-01T11:10:38.428215+00:00"
+      "sha256": "5fea440621811eefe8c92315b641090172e9e43afa2da65e3cccfa1692eeb67d",
+      "checkedAt": "2026-12-02T09:10:08.589592+00:00"
     }
   },
   "table": [
@@ -3704,38 +3704,38 @@
   ],
   "today": [
     {
-      "id": "bf-4a48d8d4df66",
-      "dateEvent": "2026-12-01",
-      "strTime": "11:00:00",
+      "id": "bf-041e4ea5f8cf",
+      "dateEvent": "2026-12-02",
+      "strTime": "14:00:00",
       "intRound": "",
-      "roundLabel": "Първа професионална лига - Първа фаза",
-      "strHomeTeam": "Бургас спорт",
-      "strAwayTeam": "Карнобат",
+      "roundLabel": "Купа на Аматьорската футболна лига (квалификации) - Област Бургас, 1/2 финали",
+      "strHomeTeam": "Самуил 2006",
+      "strAwayTeam": "Тунджа 2009",
       "source": "bulgarian-football.com",
       "timezone": "Europe/Sofia",
       "timeConfirmed": true,
       "status": "scheduled",
-      "kickoffAt": "2026-12-01T11:00:00+02:00",
+      "kickoffAt": "2026-12-02T14:00:00+02:00",
       "intHomeScore": null,
       "intAwayScore": null,
-      "competition": "Първа професионална лига - Първа фаза"
+      "competition": "Купа на Аматьорската футболна лига (квалификации) - Област Бургас, 1/2 финали"
     },
     {
-      "id": "bf-7b4be280de0d",
-      "dateEvent": "2026-12-01",
-      "strTime": "14:30:00",
+      "id": "bf-54def4cbdc4d",
+      "dateEvent": "2026-12-02",
+      "strTime": "15:15:00",
       "intRound": "",
-      "roundLabel": "Първа професионална лига - Първа фаза",
-      "strHomeTeam": "Вихър",
-      "strAwayTeam": "Нефтохимик 1962",
+      "roundLabel": "Купа на Аматьорската футболна лига (квалификации) - Област Бургас, 1/2 финали",
+      "strHomeTeam": "ОФК Поморие",
+      "strAwayTeam": "Бургас спорт",
       "source": "bulgarian-football.com",
       "timezone": "Europe/Sofia",
       "timeConfirmed": true,
       "status": "scheduled",
-      "kickoffAt": "2026-12-01T14:30:00+02:00",
+      "kickoffAt": "2026-12-02T15:15:00+02:00",
       "intHomeScore": null,
       "intAwayScore": null,
-      "competition": "Първа професионална лига - Първа фаза"
+      "competition": "Купа на Аматьорската футболна лига (квалификации) - Област Бургас, 1/2 финали"
     }
   ],
   "europe": {
