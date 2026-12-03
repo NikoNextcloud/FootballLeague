@@ -4,24 +4,24 @@
   "sourceUrl": "https://bulgarian-football.com/parva-liga.html",
   "season": "2026-2027",
   "timezone": "Europe/Sofia",
-  "updatedAt": "2026-12-02T09:10:08.589592+00:00",
-  "lastSuccessAt": "2026-12-02T09:10:08.589592+00:00",
+  "updatedAt": "2026-12-03T11:46:14.451339+00:00",
+  "lastSuccessAt": "2026-12-03T11:46:14.451339+00:00",
   "standingsPolicy": "published-source-order",
   "pages": {
     "parva_liga": {
       "url": "https://bulgarian-football.com/parva-liga.html",
-      "sha256": "d86cd8df1a72545997a0e658d587cef8c19f701a855562ee63e857b8b04aa282",
-      "checkedAt": "2026-12-02T09:10:08.589592+00:00"
+      "sha256": "2442a4f4beeb32ab5868c0bc02fb701a66d3688519b9d7d33fb7b4ef836ccbdc",
+      "checkedAt": "2026-12-03T11:46:14.451339+00:00"
     },
     "europe": {
       "url": "https://bulgarian-football.com/evroturniri.html",
-      "sha256": "0c093cd291b60674a86f47d9369f5c39146943b034c32248d977543c9d33078f",
-      "checkedAt": "2026-12-02T09:10:08.589592+00:00"
+      "sha256": "d42009fb9aabfd90f9f03f2422ff615c4b678eba088a8c8f20ce25842e4679d4",
+      "checkedAt": "2026-12-03T11:46:14.451339+00:00"
     },
     "today": {
       "url": "https://bulgarian-football.com/machovete-dnes.html",
-      "sha256": "5fea440621811eefe8c92315b641090172e9e43afa2da65e3cccfa1692eeb67d",
-      "checkedAt": "2026-12-02T09:10:08.589592+00:00"
+      "sha256": "484ed98ec2e46db4019e1640ac625b82d9530b1d6baeecbe2d50eecf76826cc2",
+      "checkedAt": "2026-12-03T11:46:14.451339+00:00"
     }
   },
   "table": [
@@ -1965,7 +1965,7 @@
     {
       "id": "bf-65006d4cd276",
       "dateEvent": "2026-12-04",
-      "strTime": "18:00:00",
+      "strTime": "12:30:00",
       "intRound": "17",
       "roundLabel": "XVII кръг",
       "strHomeTeam": "Славия",
@@ -1974,7 +1974,7 @@
       "timezone": "Europe/Sofia",
       "timeConfirmed": true,
       "status": "scheduled",
-      "kickoffAt": "2026-12-04T18:00:00+02:00",
+      "kickoffAt": "2026-12-04T12:30:00+02:00",
       "intHomeScore": null,
       "intAwayScore": null
     },
@@ -3704,38 +3704,21 @@
   ],
   "today": [
     {
-      "id": "bf-041e4ea5f8cf",
-      "dateEvent": "2026-12-02",
-      "strTime": "14:00:00",
+      "id": "bf-f63625fc0ec2",
+      "dateEvent": "2026-12-03",
+      "strTime": "18:30:00",
       "intRound": "",
-      "roundLabel": "Купа на Аматьорската футболна лига (квалификации) - Област Бургас, 1/2 финали",
-      "strHomeTeam": "Самуил 2006",
-      "strAwayTeam": "Тунджа 2009",
+      "roundLabel": "Първа професионална лига - Първа фаза",
+      "strHomeTeam": "Левски",
+      "strAwayTeam": "Лудогорец",
       "source": "bulgarian-football.com",
       "timezone": "Europe/Sofia",
       "timeConfirmed": true,
       "status": "scheduled",
-      "kickoffAt": "2026-12-02T14:00:00+02:00",
+      "kickoffAt": "2026-12-03T18:30:00+02:00",
       "intHomeScore": null,
       "intAwayScore": null,
-      "competition": "Купа на Аматьорската футболна лига (квалификации) - Област Бургас, 1/2 финали"
-    },
-    {
-      "id": "bf-54def4cbdc4d",
-      "dateEvent": "2026-12-02",
-      "strTime": "15:15:00",
-      "intRound": "",
-      "roundLabel": "Купа на Аматьорската футболна лига (квалификации) - Област Бургас, 1/2 финали",
-      "strHomeTeam": "ОФК Поморие",
-      "strAwayTeam": "Бургас спорт",
-      "source": "bulgarian-football.com",
-      "timezone": "Europe/Sofia",
-      "timeConfirmed": true,
-      "status": "scheduled",
-      "kickoffAt": "2026-12-02T15:15:00+02:00",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "competition": "Купа на Аматьорската футболна лига (квалификации) - Област Бургас, 1/2 финали"
+      "competition": "Първа професионална лига - Първа фаза"
     }
   ],
   "europe": {
