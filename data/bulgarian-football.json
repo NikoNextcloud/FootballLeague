@@ -4,24 +4,24 @@
   "sourceUrl": "https://bulgarian-football.com/parva-liga.html",
   "season": "2026-2027",
   "timezone": "Europe/Sofia",
-  "updatedAt": "2026-12-04T07:26:10.700769+00:00",
-  "lastSuccessAt": "2026-12-04T07:26:10.700769+00:00",
+  "updatedAt": "2026-12-04T16:22:42.809582+00:00",
+  "lastSuccessAt": "2026-12-04T16:22:42.809582+00:00",
   "standingsPolicy": "published-source-order",
   "pages": {
     "parva_liga": {
       "url": "https://bulgarian-football.com/parva-liga.html",
-      "sha256": "d02f23d60957ef8ab028283da0e5f71bf05c50f93577b373d0f538586159214e",
-      "checkedAt": "2026-12-04T07:26:10.700769+00:00"
+      "sha256": "b042cce4b0aa94e9e8d2e1962351405a7bd4855a3371a1b58a3bbcd0ad3d45b7",
+      "checkedAt": "2026-12-04T16:22:42.809582+00:00"
     },
     "europe": {
       "url": "https://bulgarian-football.com/evroturniri.html",
-      "sha256": "7844f784133bf36714e7247d6195b0ae0669ee52fe3344273989ea1eabf19a80",
-      "checkedAt": "2026-12-04T07:26:10.700769+00:00"
+      "sha256": "7f414d4902ab413264ec2730a55218b9d1b50f18c7630d7b878ea27d6a135f46",
+      "checkedAt": "2026-12-04T16:22:42.809582+00:00"
     },
     "today": {
       "url": "https://bulgarian-football.com/machovete-dnes.html",
-      "sha256": "fa3f77adc66e872ca0dd9f2827808df07f72e9afaded26bbdf0c0c3d0d64e6c7",
-      "checkedAt": "2026-12-04T07:26:10.700769+00:00"
+      "sha256": "82f83afc54273e9985cf7d178e50b64ef68b4011471806ad6d9ae9644f323a0e",
+      "checkedAt": "2026-12-04T16:22:42.809582+00:00"
     }
   },
   "table": [
@@ -124,13 +124,13 @@
     {
       "intRank": 9,
       "strTeam": "Славия",
-      "intPlayed": 16,
+      "intPlayed": 17,
       "intWin": 2,
       "intDraw": 10,
-      "intLoss": 4,
+      "intLoss": 5,
       "intGoalsFor": 10,
-      "intGoalsAgainst": 10,
-      "intGoalDifference": 0,
+      "intGoalsAgainst": 11,
+      "intGoalDifference": -1,
       "intPoints": 16
     },
     {
@@ -147,6 +147,18 @@
     },
     {
       "intRank": 11,
+      "strTeam": "Ботев Враца",
+      "intPlayed": 16,
+      "intWin": 3,
+      "intDraw": 5,
+      "intLoss": 8,
+      "intGoalsFor": 13,
+      "intGoalsAgainst": 25,
+      "intGoalDifference": -12,
+      "intPoints": 14
+    },
+    {
+      "intRank": 12,
       "strTeam": "Дунав Русе",
       "intPlayed": 15,
       "intWin": 3,
@@ -158,7 +170,7 @@
       "intPoints": 12
     },
     {
-      "intRank": 12,
+      "intRank": 13,
       "strTeam": "Септември София",
       "intPlayed": 15,
       "intWin": 3,
@@ -168,18 +180,6 @@
       "intGoalsAgainst": 25,
       "intGoalDifference": -13,
       "intPoints": 12
-    },
-    {
-      "intRank": 13,
-      "strTeam": "Ботев Враца",
-      "intPlayed": 15,
-      "intWin": 2,
-      "intDraw": 5,
-      "intLoss": 8,
-      "intGoalsFor": 12,
-      "intGoalsAgainst": 25,
-      "intGoalDifference": -13,
-      "intPoints": 11
     },
     {
       "intRank": 14,
@@ -1974,10 +1974,11 @@
       "source": "bulgarian-football.com",
       "timezone": "Europe/Sofia",
       "timeConfirmed": true,
-      "status": "scheduled",
+      "status": "finished",
       "kickoffAt": "2026-12-04T12:30:00+02:00",
-      "intHomeScore": null,
-      "intAwayScore": null
+      "intHomeScore": "0",
+      "intAwayScore": "1",
+      "halftime": "0:0"
     },
     {
       "id": "bf-5c4be04d6baa",
@@ -3701,6 +3702,11 @@
       "player": "Ертан Томбак",
       "team": "Черно море",
       "goals": 1
+    },
+    {
+      "player": "Лазар Боянов",
+      "team": "Ботев Враца",
+      "goals": 1
     }
   ],
   "today": [
@@ -3715,10 +3721,11 @@
       "source": "bulgarian-football.com",
       "timezone": "Europe/Sofia",
       "timeConfirmed": true,
-      "status": "scheduled",
+      "status": "finished",
       "kickoffAt": "2026-12-04T12:30:00+02:00",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "0",
+      "intAwayScore": "1",
+      "halftime": "0:0",
       "competition": "Първа професионална лига - Първа фаза"
     },
     {
@@ -3749,10 +3756,11 @@
       "source": "bulgarian-football.com",
       "timezone": "Europe/Sofia",
       "timeConfirmed": true,
-      "status": "scheduled",
+      "status": "finished",
       "kickoffAt": "2026-12-04T15:15:00+02:00",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "0",
+      "intAwayScore": "3",
+      "halftime": "0:2",
       "competition": "Втора професионална лига"
     }
   ],
@@ -4259,7 +4267,7 @@
   "integrity": {
     "status": "mismatch",
     "checkedTeams": 14,
-    "completedMatches": 104,
+    "completedMatches": 105,
     "comparedFields": [
       "intPlayed",
       "intWin",
@@ -4395,8 +4403,8 @@
         "team": "Ботев Враца",
         "differences": {
           "intPlayed": {
-            "published": 15,
-            "fromResults": 13
+            "published": 16,
+            "fromResults": 14
           },
           "intLoss": {
             "published": 8,
