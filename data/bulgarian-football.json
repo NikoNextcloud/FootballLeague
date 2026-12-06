@@ -4,24 +4,24 @@
   "sourceUrl": "https://bulgarian-football.com/parva-liga.html",
   "season": "2026-2027",
   "timezone": "Europe/Sofia",
-  "updatedAt": "2026-12-06T02:55:36.930937+00:00",
-  "lastSuccessAt": "2026-12-06T02:55:36.930937+00:00",
+  "updatedAt": "2026-12-06T11:44:04.329164+00:00",
+  "lastSuccessAt": "2026-12-06T11:44:04.329164+00:00",
   "standingsPolicy": "published-source-order",
   "pages": {
     "parva_liga": {
       "url": "https://bulgarian-football.com/parva-liga.html",
-      "sha256": "8c4a44d382692ba9fdc644df43018acdc31f9926559a84a760f98df6240ed9f8",
-      "checkedAt": "2026-12-06T02:55:36.930937+00:00"
+      "sha256": "1e77df8bf9ce8359ec577c5591fa23fbbb950f75de9cba81e54756d0c161a681",
+      "checkedAt": "2026-12-06T11:44:04.329164+00:00"
     },
     "europe": {
       "url": "https://bulgarian-football.com/evroturniri.html",
-      "sha256": "5f3b00edb3fe581d800e0960677343a502fd5c9e70e5a35239843f6fd66bd597",
-      "checkedAt": "2026-12-06T02:55:36.930937+00:00"
+      "sha256": "48bfdc52859a285f7ca6d01cfdfbbfa143da067f230352e751c656c4458e07f6",
+      "checkedAt": "2026-12-06T11:44:04.329164+00:00"
     },
     "today": {
       "url": "https://bulgarian-football.com/machovete-dnes.html",
-      "sha256": "1532bab16e42d891610e4eb62e3cc273bc9b2487fbe7d20aeb64fdbaac9c90bb",
-      "checkedAt": "2026-12-06T02:55:36.930937+00:00"
+      "sha256": "1c39f4ada3f948e8474ad412a4e494214c5af3910db585132211ee6f38e477a4",
+      "checkedAt": "2026-12-06T11:44:04.329164+00:00"
     }
   },
   "table": [
@@ -3733,10 +3733,11 @@
       "source": "bulgarian-football.com",
       "timezone": "Europe/Sofia",
       "timeConfirmed": true,
-      "status": "scheduled",
+      "status": "finished",
       "kickoffAt": "2026-12-06T10:00:00+02:00",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "0",
+      "intAwayScore": "3",
+      "halftime": "",
       "competition": "Югозападна Трета лига"
     },
     {
@@ -3869,10 +3870,11 @@
       "source": "bulgarian-football.com",
       "timezone": "Europe/Sofia",
       "timeConfirmed": true,
-      "status": "scheduled",
+      "status": "finished",
       "kickoffAt": "2026-12-06T11:00:00+02:00",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "0",
+      "intAwayScore": "5",
+      "halftime": "",
       "competition": "Югозападна Трета лига"
     },
     {
@@ -4005,10 +4007,11 @@
       "source": "bulgarian-football.com",
       "timezone": "Europe/Sofia",
       "timeConfirmed": true,
-      "status": "scheduled",
+      "status": "finished",
       "kickoffAt": "2026-12-06T11:00:00+02:00",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "2",
+      "intAwayScore": "0",
+      "halftime": "0:0",
       "competition": "Югозападна Трета лига"
     },
     {
@@ -4172,23 +4175,6 @@
       "roundLabel": "Югозападна Трета лига",
       "strHomeTeam": "Локомотив",
       "strAwayTeam": "Ботев Пловдив",
-      "source": "bulgarian-football.com",
-      "timezone": "Europe/Sofia",
-      "timeConfirmed": true,
-      "status": "scheduled",
-      "kickoffAt": "2026-12-06T13:00:00+02:00",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "competition": "Югозападна Трета лига"
-    },
-    {
-      "id": "bf-86199724acd2",
-      "dateEvent": "2026-12-06",
-      "strTime": "13:00:00",
-      "intRound": "",
-      "roundLabel": "Югозападна Трета лига",
-      "strHomeTeam": "Лудогорец",
-      "strAwayTeam": "Пирин 22",
       "source": "bulgarian-football.com",
       "timezone": "Europe/Sofia",
       "timeConfirmed": true,
