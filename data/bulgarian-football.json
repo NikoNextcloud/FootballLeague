@@ -4,29 +4,41 @@
   "sourceUrl": "https://bulgarian-football.com/parva-liga.html",
   "season": "2026-2027",
   "timezone": "Europe/Sofia",
-  "updatedAt": "2026-12-07T10:29:59.524160+00:00",
-  "lastSuccessAt": "2026-12-07T10:29:59.524160+00:00",
+  "updatedAt": "2026-12-08T00:00:23.691796+00:00",
+  "lastSuccessAt": "2026-12-08T00:00:23.691796+00:00",
   "standingsPolicy": "published-source-order",
   "pages": {
     "parva_liga": {
       "url": "https://bulgarian-football.com/parva-liga.html",
-      "sha256": "1c3c20ad8fee905b8d815dc8a33f180481dbd986fafdcbb26d9bcfb628b116d4",
-      "checkedAt": "2026-12-07T10:29:59.524160+00:00"
+      "sha256": "51da12a17008476981a8680878e6f2621ac6175f6db523097818c8c8e22c7f55",
+      "checkedAt": "2026-12-08T00:00:23.691796+00:00"
     },
     "europe": {
       "url": "https://bulgarian-football.com/evroturniri.html",
-      "sha256": "865d7c2821027969e1b9948436e327f6064cd8193625d86ac18be7f50ae6a840",
-      "checkedAt": "2026-12-07T10:29:59.524160+00:00"
+      "sha256": "855bc0b7d721653959e6017ab0d0c8f4ac6b04c34ce08fea578dcdf337b23668",
+      "checkedAt": "2026-12-08T00:00:23.691796+00:00"
     },
     "today": {
       "url": "https://bulgarian-football.com/machovete-dnes.html",
-      "sha256": "fb153b78c685e688187931930077696eb03880443945b6473d5f2b0562d44a8e",
-      "checkedAt": "2026-12-07T10:29:59.524160+00:00"
+      "sha256": "262861478038e75b9e575dc709a9e6bc151b7b23225ac3a9398adbe5f0e2a116",
+      "checkedAt": "2026-12-08T00:00:23.691796+00:00"
     }
   },
   "table": [
     {
       "intRank": 1,
+      "strTeam": "Лудогорец",
+      "intPlayed": 16,
+      "intWin": 12,
+      "intDraw": 3,
+      "intLoss": 1,
+      "intGoalsFor": 32,
+      "intGoalsAgainst": 11,
+      "intGoalDifference": 21,
+      "intPoints": 39
+    },
+    {
+      "intRank": 2,
       "strTeam": "ЦСКА",
       "intPlayed": 16,
       "intWin": 11,
@@ -36,18 +48,6 @@
       "intGoalsAgainst": 12,
       "intGoalDifference": 24,
       "intPoints": 38
-    },
-    {
-      "intRank": 2,
-      "strTeam": "Лудогорец",
-      "intPlayed": 15,
-      "intWin": 11,
-      "intDraw": 3,
-      "intLoss": 1,
-      "intGoalsFor": 28,
-      "intGoalsAgainst": 11,
-      "intGoalDifference": 17,
-      "intPoints": 36
     },
     {
       "intRank": 3,
@@ -124,13 +124,13 @@
     {
       "intRank": 9,
       "strTeam": "Черно море",
-      "intPlayed": 16,
+      "intPlayed": 17,
       "intWin": 4,
       "intDraw": 5,
-      "intLoss": 7,
+      "intLoss": 8,
       "intGoalsFor": 18,
-      "intGoalsAgainst": 24,
-      "intGoalDifference": -6,
+      "intGoalsAgainst": 28,
+      "intGoalDifference": -10,
       "intPoints": 17
     },
     {
@@ -2059,10 +2059,11 @@
       "source": "bulgarian-football.com",
       "timezone": "Europe/Sofia",
       "timeConfirmed": true,
-      "status": "scheduled",
+      "status": "finished",
       "kickoffAt": "2026-12-07T18:00:00+02:00",
-      "intHomeScore": null,
-      "intAwayScore": null
+      "intHomeScore": "4",
+      "intAwayScore": "0",
+      "halftime": "4:0"
     },
     {
       "id": "bf-732b66c964bb",
@@ -3027,6 +3028,11 @@
       "goals": 8
     },
     {
+      "player": "Ивайло Чочев",
+      "team": "Лудогорец",
+      "goals": 8
+    },
+    {
       "player": "Атанас Илиев",
       "team": "ЦСКА 1948",
       "goals": 7
@@ -3042,18 +3048,13 @@
       "goals": 6
     },
     {
-      "player": "Ивайло Чочев",
+      "player": "Бърнард Текпетей",
       "team": "Лудогорец",
       "goals": 6
     },
     {
       "player": "Фредерик Масиел",
       "team": "ЦСКА 1948",
-      "goals": 5
-    },
-    {
-      "player": "Бърнард Текпетей",
-      "team": "Лудогорец",
       "goals": 5
     },
     {
@@ -3710,59 +3711,64 @@
       "player": "Георги Миланов",
       "team": "Ботев Пловдив",
       "goals": 1
+    },
+    {
+      "player": "Натан Фернандес",
+      "team": "Лудогорец",
+      "goals": 1
     }
   ],
   "today": [
     {
-      "id": "bf-0336bc0862cf",
-      "dateEvent": "2026-12-07",
-      "strTime": "11:30:00",
+      "id": "bf-2c86683f4623",
+      "dateEvent": "2026-12-08",
+      "strTime": "13:00:00",
       "intRound": "",
-      "roundLabel": "Втора професионална лига",
-      "strHomeTeam": "ЦСКА",
-      "strAwayTeam": "Етър ВТ",
+      "roundLabel": "Деца: Купа на БФС",
+      "strHomeTeam": "ЦСКА 1948",
+      "strAwayTeam": "Ботев Пловдив",
       "source": "bulgarian-football.com",
       "timezone": "Europe/Sofia",
       "timeConfirmed": true,
       "status": "scheduled",
-      "kickoffAt": "2026-12-07T11:30:00+02:00",
+      "kickoffAt": "2026-12-08T13:00:00+02:00",
       "intHomeScore": null,
       "intAwayScore": null,
-      "competition": "Втора професионална лига"
+      "competition": "Деца: Купа на БФС"
     },
     {
-      "id": "bf-24e8df25ddaa",
-      "dateEvent": "2026-12-07",
+      "id": "bf-b06ee0694994",
+      "dateEvent": "2026-12-08",
+      "strTime": "13:30:00",
+      "intRound": "",
+      "roundLabel": "Деца: Купа на БФС",
+      "strHomeTeam": "Академик",
+      "strAwayTeam": "ЦСКА",
+      "source": "bulgarian-football.com",
+      "timezone": "Europe/Sofia",
+      "timeConfirmed": true,
+      "status": "scheduled",
+      "kickoffAt": "2026-12-08T13:30:00+02:00",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "competition": "Деца: Купа на БФС"
+    },
+    {
+      "id": "bf-1294e4d7426b",
+      "dateEvent": "2026-12-08",
       "strTime": "14:00:00",
       "intRound": "",
-      "roundLabel": "Втора професионална лига",
-      "strHomeTeam": "ЦСКА II (София)",
-      "strAwayTeam": "Пирин 22",
+      "roundLabel": "Деца: Купа на БФС",
+      "strHomeTeam": "Самуил 2006",
+      "strAwayTeam": "Тунджа 2009",
       "source": "bulgarian-football.com",
       "timezone": "Europe/Sofia",
       "timeConfirmed": true,
       "status": "scheduled",
-      "kickoffAt": "2026-12-07T14:00:00+02:00",
+      "kickoffAt": "2026-12-08T14:00:00+02:00",
       "intHomeScore": null,
       "intAwayScore": null,
-      "competition": "Втора професионална лига"
-    },
-    {
-      "id": "bf-5cb7d92f6569",
-      "dateEvent": "2026-12-07",
-      "strTime": "18:00:00",
-      "intRound": "",
-      "roundLabel": "Първа професионална лига - Първа фаза",
-      "strHomeTeam": "Лудогорец",
-      "strAwayTeam": "Черно море",
-      "source": "bulgarian-football.com",
-      "timezone": "Europe/Sofia",
-      "timeConfirmed": true,
-      "status": "scheduled",
-      "kickoffAt": "2026-12-07T18:00:00+02:00",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "competition": "Първа професионална лига - Първа фаза"
+      "competition": "Деца: Купа на БФС"
     }
   ],
   "europe": {
@@ -4268,7 +4274,7 @@
   "integrity": {
     "status": "mismatch",
     "checkedTeams": 14,
-    "completedMatches": 109,
+    "completedMatches": 110,
     "comparedFields": [
       "intPlayed",
       "intWin",
@@ -4429,8 +4435,8 @@
         "team": "Черно море",
         "differences": {
           "intPlayed": {
-            "published": 16,
-            "fromResults": 15
+            "published": 17,
+            "fromResults": 16
           },
           "intWin": {
             "published": 4,
