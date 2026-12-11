@@ -4,24 +4,24 @@
   "sourceUrl": "https://bulgarian-football.com/parva-liga.html",
   "season": "2026-2027",
   "timezone": "Europe/Sofia",
-  "updatedAt": "2026-12-11T03:41:01.872245+00:00",
-  "lastSuccessAt": "2026-12-11T03:41:01.872245+00:00",
+  "updatedAt": "2026-12-11T20:13:09.429706+00:00",
+  "lastSuccessAt": "2026-12-11T20:13:09.429706+00:00",
   "standingsPolicy": "published-source-order",
   "pages": {
     "parva_liga": {
       "url": "https://bulgarian-football.com/parva-liga.html",
-      "sha256": "7e0012b743520caf69729bd90ee5087f817eef937438c868fd56a7fc2d712240",
-      "checkedAt": "2026-12-11T03:41:01.872245+00:00"
+      "sha256": "a8533b4830a7d01cc52b0add574906cffaa38d11776f0547cec28468086dce51",
+      "checkedAt": "2026-12-11T20:13:09.429706+00:00"
     },
     "europe": {
       "url": "https://bulgarian-football.com/evroturniri.html",
-      "sha256": "c8ece54c49d3134330577beaa55b2b3e7281cd5d6a04ea5fee68b094ae58c94d",
-      "checkedAt": "2026-12-11T03:41:01.872245+00:00"
+      "sha256": "d3287144f79928267a2ce73eefe35a3529a008d057d042479f57190e31339a7a",
+      "checkedAt": "2026-12-11T20:13:09.429706+00:00"
     },
     "today": {
       "url": "https://bulgarian-football.com/machovete-dnes.html",
-      "sha256": "2f614dd9a144963f54b866af6646f8adbba3eb611256e688fa110a3cf88df95f",
-      "checkedAt": "2026-12-11T03:41:01.872245+00:00"
+      "sha256": "75a3c46e3ae577b0d2cb33a7c311ef551ed0e49ab060670f79e180f3b9cc48a1",
+      "checkedAt": "2026-12-11T20:13:09.429706+00:00"
     }
   },
   "table": [
@@ -3730,10 +3730,11 @@
       "source": "bulgarian-football.com",
       "timezone": "Europe/Sofia",
       "timeConfirmed": true,
-      "status": "scheduled",
+      "status": "finished",
       "kickoffAt": "2026-12-11T16:00:00+02:00",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "1",
+      "intAwayScore": "0",
+      "halftime": "0:0",
       "competition": "Купа на България - Втори кръг (1/8 финали)"
     }
   ],
