@@ -4,24 +4,24 @@
   "sourceUrl": "https://bulgarian-football.com/parva-liga.html",
   "season": "2026-2027",
   "timezone": "Europe/Sofia",
-  "updatedAt": "2026-12-13T02:20:06.470774+00:00",
-  "lastSuccessAt": "2026-12-13T02:20:06.470774+00:00",
+  "updatedAt": "2026-12-13T16:19:58.453399+00:00",
+  "lastSuccessAt": "2026-12-13T16:19:58.453399+00:00",
   "standingsPolicy": "published-source-order",
   "pages": {
     "parva_liga": {
       "url": "https://bulgarian-football.com/parva-liga.html",
-      "sha256": "e89db792d5f7c2f87210ceaad3c9389a2a7e262521389908262d72dacf9d28b6",
-      "checkedAt": "2026-12-13T02:20:06.470774+00:00"
+      "sha256": "63e64141e95744e41f81ed1724ddec4ff5d9ff03986d58a782e074a808dcc1a6",
+      "checkedAt": "2026-12-13T16:19:58.453399+00:00"
     },
     "europe": {
       "url": "https://bulgarian-football.com/evroturniri.html",
-      "sha256": "b304bf937ab9320c201669a6e8e70a73626757285be986fd8ef4f896a69c61ee",
-      "checkedAt": "2026-12-13T02:20:06.470774+00:00"
+      "sha256": "b0c07dc521885d0b022d53cecedbfd39c32938c6d0a065b0285c2de426bab8d6",
+      "checkedAt": "2026-12-13T16:19:58.453399+00:00"
     },
     "today": {
       "url": "https://bulgarian-football.com/machovete-dnes.html",
-      "sha256": "fc5d9b6b70c0d7c771066b622326980e2d42eec11d29c2e89fd18e073510b63a",
-      "checkedAt": "2026-12-13T02:20:06.470774+00:00"
+      "sha256": "a5250c07f8770f9f61997c427aaec07ecffd88775411859fc8926d87904762dc",
+      "checkedAt": "2026-12-13T16:19:58.453399+00:00"
     }
   },
   "table": [
@@ -3798,10 +3798,11 @@
       "source": "bulgarian-football.com",
       "timezone": "Europe/Sofia",
       "timeConfirmed": true,
-      "status": "scheduled",
+      "status": "finished",
       "kickoffAt": "2026-12-13T11:30:00+02:00",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "0",
+      "intAwayScore": "3",
+      "halftime": "",
       "competition": "Купа на България - Втори кръг (1/8 финали)"
     },
     {
@@ -3849,10 +3850,11 @@
       "source": "bulgarian-football.com",
       "timezone": "Europe/Sofia",
       "timeConfirmed": true,
-      "status": "scheduled",
+      "status": "finished",
       "kickoffAt": "2026-12-13T12:00:00+02:00",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "5",
+      "intAwayScore": "0",
+      "halftime": "1:0",
       "competition": "Купа на България - Втори кръг (1/8 финали)"
     },
     {
@@ -3934,10 +3936,11 @@
       "source": "bulgarian-football.com",
       "timezone": "Europe/Sofia",
       "timeConfirmed": true,
-      "status": "scheduled",
+      "status": "finished",
       "kickoffAt": "2026-12-13T13:30:00+02:00",
-      "intHomeScore": null,
-      "intAwayScore": null,
+      "intHomeScore": "4",
+      "intAwayScore": "0",
+      "halftime": "",
       "competition": "Купа на България - Втори кръг (1/8 финали)"
     },
     {
@@ -4262,23 +4265,6 @@
       "intHomeScore": null,
       "intAwayScore": null,
       "competition": "Североизточна Трета лига"
-    },
-    {
-      "id": "bf-0b7418377b8d",
-      "dateEvent": "2026-12-13",
-      "strTime": "15:00:00",
-      "intRound": "",
-      "roundLabel": "Купа на България - Втори кръг (1/8 финали)",
-      "strHomeTeam": "ЦСКА 1948",
-      "strAwayTeam": "Ботев Враца",
-      "source": "bulgarian-football.com",
-      "timezone": "Europe/Sofia",
-      "timeConfirmed": true,
-      "status": "scheduled",
-      "kickoffAt": "2026-12-13T15:00:00+02:00",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "competition": "Купа на България - Втори кръг (1/8 финали)"
     },
     {
       "id": "bf-e169245a20c9",
