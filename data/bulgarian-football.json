@@ -4,24 +4,24 @@
   "sourceUrl": "https://bulgarian-football.com/parva-liga.html",
   "season": "2026-2027",
   "timezone": "Europe/Sofia",
-  "updatedAt": "2026-12-14T06:35:27.021632+00:00",
-  "lastSuccessAt": "2026-12-14T06:35:27.021632+00:00",
+  "updatedAt": "2026-12-15T02:42:12.798429+00:00",
+  "lastSuccessAt": "2026-12-15T02:42:12.798429+00:00",
   "standingsPolicy": "published-source-order",
   "pages": {
     "parva_liga": {
       "url": "https://bulgarian-football.com/parva-liga.html",
-      "sha256": "d3af7af64d00b165787016ea747e526374ee8610558efa48b72c909dc6a20e42",
-      "checkedAt": "2026-12-14T06:35:27.021632+00:00"
+      "sha256": "bbc998e6cb36a08a708ebc7064065c2fa328cf5a54486095f239e84d38cc0488",
+      "checkedAt": "2026-12-15T02:42:12.798429+00:00"
     },
     "europe": {
       "url": "https://bulgarian-football.com/evroturniri.html",
-      "sha256": "c58ca08f07fecde0027efb728bcd329454e8d023ce363f6dacd66fe3638d79e2",
-      "checkedAt": "2026-12-14T06:35:27.021632+00:00"
+      "sha256": "c4b8ef542208121800cb81f908501deba579e5aa158a9ae53e7a1c7068fd8be2",
+      "checkedAt": "2026-12-15T02:42:12.798429+00:00"
     },
     "today": {
       "url": "https://bulgarian-football.com/machovete-dnes.html",
-      "sha256": "181f229888a8efee7c65b07339cdc078fcce21821317ab00e8ceed07eec35ccc",
-      "checkedAt": "2026-12-14T06:35:27.021632+00:00"
+      "sha256": "4a1145e498e55871adeae1441dc4075fc2f7b559f8d253c836be5960dedcf60b",
+      "checkedAt": "2026-12-15T02:42:12.798429+00:00"
     }
   },
   "table": [
@@ -3720,35 +3720,18 @@
   ],
   "today": [
     {
-      "id": "bf-fe97d7c1c343",
-      "dateEvent": "2026-12-14",
-      "strTime": "14:30:00",
-      "intRound": "",
-      "roundLabel": "Купа на България - Втори кръг (1/8 финали)",
-      "strHomeTeam": "Тунджа 2009",
-      "strAwayTeam": "ФК Сливен",
-      "source": "bulgarian-football.com",
-      "timezone": "Europe/Sofia",
-      "timeConfirmed": true,
-      "status": "scheduled",
-      "kickoffAt": "2026-12-14T14:30:00+02:00",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "competition": "Купа на България - Втори кръг (1/8 финали)"
-    },
-    {
-      "id": "bf-22702e271993",
-      "dateEvent": "2026-12-14",
+      "id": "bf-89032e84ac2e",
+      "dateEvent": "2026-12-15",
       "strTime": "18:00:00",
       "intRound": "",
       "roundLabel": "Купа на България - Втори кръг (1/8 финали)",
-      "strHomeTeam": "Славия",
-      "strAwayTeam": "ЦСКА",
+      "strHomeTeam": "Левски",
+      "strAwayTeam": "Лудогорец",
       "source": "bulgarian-football.com",
       "timezone": "Europe/Sofia",
       "timeConfirmed": true,
       "status": "scheduled",
-      "kickoffAt": "2026-12-14T18:00:00+02:00",
+      "kickoffAt": "2026-12-15T18:00:00+02:00",
       "intHomeScore": null,
       "intAwayScore": null,
       "competition": "Купа на България - Втори кръг (1/8 финали)"
