@@ -4,24 +4,24 @@
   "sourceUrl": "https://bulgarian-football.com/parva-liga.html",
   "season": "2026-2027",
   "timezone": "Europe/Sofia",
-  "updatedAt": "2026-12-15T02:42:12.798429+00:00",
-  "lastSuccessAt": "2026-12-15T02:42:12.798429+00:00",
+  "updatedAt": "2026-12-15T22:15:27.199008+00:00",
+  "lastSuccessAt": "2026-12-15T22:15:27.199008+00:00",
   "standingsPolicy": "published-source-order",
   "pages": {
     "parva_liga": {
       "url": "https://bulgarian-football.com/parva-liga.html",
-      "sha256": "bbc998e6cb36a08a708ebc7064065c2fa328cf5a54486095f239e84d38cc0488",
-      "checkedAt": "2026-12-15T02:42:12.798429+00:00"
+      "sha256": "f0c8b5c67d12b5ed04b7d224418a715c44c6df768c1aba69af6cdafd4b6edbe3",
+      "checkedAt": "2026-12-15T22:15:27.199008+00:00"
     },
     "europe": {
       "url": "https://bulgarian-football.com/evroturniri.html",
-      "sha256": "c4b8ef542208121800cb81f908501deba579e5aa158a9ae53e7a1c7068fd8be2",
-      "checkedAt": "2026-12-15T02:42:12.798429+00:00"
+      "sha256": "ffe9c0674ca55b531e461e70db5ac9fd59a7fcdc831ecdd40938ba9f70696622",
+      "checkedAt": "2026-12-15T22:15:27.199008+00:00"
     },
     "today": {
       "url": "https://bulgarian-football.com/machovete-dnes.html",
-      "sha256": "4a1145e498e55871adeae1441dc4075fc2f7b559f8d253c836be5960dedcf60b",
-      "checkedAt": "2026-12-15T02:42:12.798429+00:00"
+      "sha256": "c4dc745d5bbca4b3b06c2544db1b2921340b3b902992575d3298581d413417c6",
+      "checkedAt": "2026-12-15T22:15:27.199008+00:00"
     }
   },
   "table": [
@@ -3718,25 +3718,7 @@
       "goals": 1
     }
   ],
-  "today": [
-    {
-      "id": "bf-89032e84ac2e",
-      "dateEvent": "2026-12-15",
-      "strTime": "18:00:00",
-      "intRound": "",
-      "roundLabel": "Купа на България - Втори кръг (1/8 финали)",
-      "strHomeTeam": "Левски",
-      "strAwayTeam": "Лудогорец",
-      "source": "bulgarian-football.com",
-      "timezone": "Europe/Sofia",
-      "timeConfirmed": true,
-      "status": "scheduled",
-      "kickoffAt": "2026-12-15T18:00:00+02:00",
-      "intHomeScore": null,
-      "intAwayScore": null,
-      "competition": "Купа на България - Втори кръг (1/8 финали)"
-    }
-  ],
+  "today": [],
   "europe": {
     "participants": [
       {
