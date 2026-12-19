@@ -4,24 +4,24 @@
   "sourceUrl": "https://bulgarian-football.com/parva-liga.html",
   "season": "2026-2027",
   "timezone": "Europe/Sofia",
-  "updatedAt": "2026-12-19T14:36:20.781175+00:00",
-  "lastSuccessAt": "2026-12-19T14:36:20.781175+00:00",
+  "updatedAt": "2026-12-19T18:49:47.022171+00:00",
+  "lastSuccessAt": "2026-12-19T18:49:47.022171+00:00",
   "standingsPolicy": "published-source-order",
   "pages": {
     "parva_liga": {
       "url": "https://bulgarian-football.com/parva-liga.html",
-      "sha256": "2c6ec0ba6890c1a84c413807509bf7feacc0759a51659aee448401893506ceca",
-      "checkedAt": "2026-12-19T14:36:20.781175+00:00"
+      "sha256": "5641a9739345f79eba5ebe57de40aab5178bf28bcacb5ed5fbe018abf24b2a4a",
+      "checkedAt": "2026-12-19T18:49:47.022171+00:00"
     },
     "europe": {
       "url": "https://bulgarian-football.com/evroturniri.html",
-      "sha256": "3b1720e58e0c1e01c27714594bfefa5e9215843bb25a177b8fd18f49b46a7731",
-      "checkedAt": "2026-12-19T14:36:20.781175+00:00"
+      "sha256": "0c0f0afc183dd2ee12573981232d578f68b118a13203b98133b9eeb7e3d299d9",
+      "checkedAt": "2026-12-19T18:49:47.022171+00:00"
     },
     "today": {
       "url": "https://bulgarian-football.com/machovete-dnes.html",
-      "sha256": "a70a1d132aee39ee157828f4ccf1930824190e93887ffb68550e36a62fa46601",
-      "checkedAt": "2026-12-19T14:36:20.781175+00:00"
+      "sha256": "bf7455166dfec4cc67c074f32d5b4f9134809ffd5e0e104574557c227100610c",
+      "checkedAt": "2026-12-19T18:49:47.022171+00:00"
     }
   },
   "table": [
@@ -3548,7 +3548,7 @@
       "goals": 1
     },
     {
-      "player": "Моамед Медфаи",
+      "player": "Мохамед Медфаи",
       "team": "Локомотив София",
       "goals": 1
     },
