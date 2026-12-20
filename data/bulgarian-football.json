@@ -4,24 +4,24 @@
   "sourceUrl": "https://bulgarian-football.com/parva-liga.html",
   "season": "2026-2027",
   "timezone": "Europe/Sofia",
-  "updatedAt": "2026-12-20T00:11:15.406944+00:00",
-  "lastSuccessAt": "2026-12-20T00:11:15.406944+00:00",
+  "updatedAt": "2026-12-20T05:21:49.852026+00:00",
+  "lastSuccessAt": "2026-12-20T05:21:49.852026+00:00",
   "standingsPolicy": "published-source-order",
   "pages": {
     "parva_liga": {
       "url": "https://bulgarian-football.com/parva-liga.html",
-      "sha256": "ed9f1a1145b55a954bbc970734cf421f7d908ba85582fbd56e108497047ed6e4",
-      "checkedAt": "2026-12-20T00:11:15.406944+00:00"
+      "sha256": "767b9fea4b6dcfdd46ed04ef14648c4fa9173e074bf33f3e65e4def09adef1e8",
+      "checkedAt": "2026-12-20T05:21:49.852026+00:00"
     },
     "europe": {
       "url": "https://bulgarian-football.com/evroturniri.html",
-      "sha256": "5802278fcfc17ab5cde33540913eab069ad1fde8ad0afa02ce9ebecf2cd663b2",
-      "checkedAt": "2026-12-20T00:11:15.406944+00:00"
+      "sha256": "4556dbf243c1d1abbe80ea4fc00595b4e429a0017384d71b897fb7de8815f7c1",
+      "checkedAt": "2026-12-20T05:21:49.852026+00:00"
     },
     "today": {
       "url": "https://bulgarian-football.com/machovete-dnes.html",
-      "sha256": "be226b40c5e4a59107d571ae3ef1a2571ceea40bbb147cadb247fbff3e261298",
-      "checkedAt": "2026-12-20T00:11:15.406944+00:00"
+      "sha256": "1b54c55af091cca81475f679fd0f6a6cfee5e4a26c81ea940637e2c9820e5cda",
+      "checkedAt": "2026-12-20T05:21:49.852026+00:00"
     }
   },
   "table": [
