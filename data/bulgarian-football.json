@@ -4,24 +4,24 @@
   "sourceUrl": "https://bulgarian-football.com/parva-liga.html",
   "season": "2026-2027",
   "timezone": "Europe/Sofia",
-  "updatedAt": "2026-12-19T21:47:30.586384+00:00",
-  "lastSuccessAt": "2026-12-19T21:47:30.586384+00:00",
+  "updatedAt": "2026-12-20T00:11:15.406944+00:00",
+  "lastSuccessAt": "2026-12-20T00:11:15.406944+00:00",
   "standingsPolicy": "published-source-order",
   "pages": {
     "parva_liga": {
       "url": "https://bulgarian-football.com/parva-liga.html",
-      "sha256": "c6176f53d652189190c3729a192970deaff3225963970f8c3820c1e7fef8bbcc",
-      "checkedAt": "2026-12-19T21:47:30.586384+00:00"
+      "sha256": "ed9f1a1145b55a954bbc970734cf421f7d908ba85582fbd56e108497047ed6e4",
+      "checkedAt": "2026-12-20T00:11:15.406944+00:00"
     },
     "europe": {
       "url": "https://bulgarian-football.com/evroturniri.html",
-      "sha256": "963177881085a8df6f75a991a3e2d55c8bc68169faf5f6787984f13bdc7c1bcd",
-      "checkedAt": "2026-12-19T21:47:30.586384+00:00"
+      "sha256": "5802278fcfc17ab5cde33540913eab069ad1fde8ad0afa02ce9ebecf2cd663b2",
+      "checkedAt": "2026-12-20T00:11:15.406944+00:00"
     },
     "today": {
       "url": "https://bulgarian-football.com/machovete-dnes.html",
-      "sha256": "42aa643aa058748aa157cd9f12b62cb3fcae8d81ffdb7fad3d04de849aab7be5",
-      "checkedAt": "2026-12-19T21:47:30.586384+00:00"
+      "sha256": "be226b40c5e4a59107d571ae3ef1a2571ceea40bbb147cadb247fbff3e261298",
+      "checkedAt": "2026-12-20T00:11:15.406944+00:00"
     }
   },
   "table": [
@@ -3718,7 +3718,25 @@
       "goals": 1
     }
   ],
-  "today": [],
+  "today": [
+    {
+      "id": "bf-34de98ae7e2d",
+      "dateEvent": "2026-12-20",
+      "strTime": "14:00:00",
+      "intRound": "",
+      "roundLabel": "Деца: Купа на БФС",
+      "strHomeTeam": "Бургас спорт",
+      "strAwayTeam": "ОФК Поморие",
+      "source": "bulgarian-football.com",
+      "timezone": "Europe/Sofia",
+      "timeConfirmed": true,
+      "status": "scheduled",
+      "kickoffAt": "2026-12-20T14:00:00+02:00",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "competition": "Деца: Купа на БФС"
+    }
+  ],
   "europe": {
     "participants": [
       {
